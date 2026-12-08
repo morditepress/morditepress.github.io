@@ -21,6 +21,5 @@ _Looters: A Game of Unlicensed Adventure_ takes aim at the class structures, inh
 
 The good people at _Rascal_ recently published [an article about _Looters_](https://www.rascal.news/looters-reframes-treasure-and-dungeon-crawling-as-class-conflict/), exploring how the game reframes treasure hunting and dungeon crawling as class conflict.
 
-Give it a read. There's treasure in them there dungeons, and someone has already decided who it's for.
 
 <a href="https://www.rascal.news/looters-reframes-treasure-and-dungeon-crawling-as-class-conflict/" class="no-styling no-underline" target="_blank"><button class="btn btn-primary">Give it a read</button></a>
