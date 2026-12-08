@@ -1,0 +1,25 @@
+---
+title: Looters featured in Rascal
+date: 2026-11-30
+description: How Looters reframes treasure hunting and dungeon crawling as class conflict.
+tags:
+  - Looters
+  - Rascal
+image: ./Looters-Game-Mordite-Press.png
+imageAlt: Minotaur drama
+imageOG: false
+hideCoverImage: false
+hideTOC: false
+targetKeyword: ""
+environment: Production
+aliases:
+---
+
+The King owns the land, the roads, the animals, the forests and everything buried beneath. So says the King.
+
+_Looters: A Game of Unlicensed Adventure_ takes aim at the class structures, inherited power, and royal privilege lurking beneath the familiar fantasy trappings of dungeon crawling. There's a fine line between an adventurer and a common thief, and that line's drawn by whoever wears the crown.
+
+The good people at _Rascal_ recently published [an article about _Looters_](https://www.rascal.news/looters-reframes-treasure-and-dungeon-crawling-as-class-conflict/), exploring how the game reframes treasure hunting and dungeon crawling as class conflict.
+
+
+<a href="https://www.rascal.news/looters-reframes-treasure-and-dungeon-crawling-as-class-conflict/" class="no-styling no-underline" target="_blank"><button class="btn btn-primary">Give it a read</button></a>
