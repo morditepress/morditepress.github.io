@@ -1,7 +1,7 @@
 ---
 title: Looters featured in Rascal
 date: 2026-11-30
-description: How Looters reframes treasure-hunting and dungeon-crawling as class conflict.
+description: How Looters reframes treasure hunting and dungeon crawling as class conflict.
 tags:
   - Looters
   - Rascal
