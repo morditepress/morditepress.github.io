@@ -19,7 +19,7 @@ The King owns the land, the roads, the animals, the forests and, apparently, eve
 
 _Looters: A Game of Unlicensed Adventure_ takes aim at the class structures, inherited power, and royal privilege lurking beneath the familiar fantasy trappings of dungeon-crawling. There's a fine line between an adventurer and a common thief, and that line's drawn by whoever wears the crown.
 
-Our friends at _Rascal_ recently published [an article about _Looters_](https://www.rascal.news/looters-reframes-treasure-and-dungeon-crawling-as-class-conflict/), exploring how the game reframes treasure hunting and dungeon crawling as class conflict.
+The good people at _Rascal_ recently published [an article about _Looters_](https://www.rascal.news/looters-reframes-treasure-and-dungeon-crawling-as-class-conflict/), exploring how the game reframes treasure hunting and dungeon crawling as class conflict.
 
 Give it a read. There's treasure in them there dungeons, and someone has already decided who it's for.
 
