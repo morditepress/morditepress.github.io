@@ -15,7 +15,7 @@ environment: Production
 aliases:
 ---
 
-The King owns the land, the roads, the animals, the forests, and, apparently, everything buried beneath. The Crown has a rather generous definition of property.
+The King owns the land, the roads, the animals, the forests and, apparently, everything buried beneath. The Crown has a rather generous definition of property.
 
 Our latest release, _Looters_, takes aim at the class divisions, inherited power, and royal privilege lurking beneath the familiar fantasy trappings of dungeon-crawling. After all, there's a fine line between an adventurer and a common thief. Usually, that line is drawn by whoever's holding the crown.
 
