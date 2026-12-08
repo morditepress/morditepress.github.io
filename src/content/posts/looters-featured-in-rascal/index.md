@@ -15,7 +15,7 @@ environment: Production
 aliases:
 ---
 
-The King owns the land, the roads, the animals, the forests and, apparently, everything buried beneath. The Crown has a rather generous definition of property.
+The King owns the land, the roads, the animals, the forests and everything buried beneath. So says the King.
 
 _Looters: A Game of Unlicensed Adventure_ takes aim at the class structures, inherited power, and royal privilege lurking beneath the familiar fantasy trappings of dungeon-crawling. There's a fine line between an adventurer and a common thief, and that line's drawn by whoever wears the crown.
 
