@@ -8,6 +8,13 @@
       "connections": 0
     },
     {
+      "id": "advanced-loads-logistics",
+      "type": "post",
+      "title": "Advanced Loads & Logistics",
+      "slug": "advanced-loads-logistics",
+      "connections": 0
+    },
+    {
       "id": "duamn-on-born-to-lose",
       "type": "post",
       "title": "Duamn on Born To Lose",
@@ -36,6 +43,13 @@
       "connections": 0
     },
     {
+      "id": "looters-featured-in-rascal",
+      "type": "post",
+      "title": "Looters featured in Rascal",
+      "slug": "looters-featured-in-rascal",
+      "connections": 0
+    },
+    {
       "id": "looters-smash-grab",
       "type": "post",
       "title": "LOOTERS: Smash & Grab",
@@ -48,6 +62,13 @@
       "title": "Owen on Born to Lose",
       "slug": "owen-on-born-to-lose",
       "connections": 0
+    },
+    {
+      "id": "the-old-game",
+      "type": "post",
+      "title": "The Old Game",
+      "slug": "the-old-game",
+      "connections": 0
     }
   ],
   "connections": [
@@ -58,9 +79,9 @@
     }
   ],
   "metadata": {
-    "totalPosts": 7,
+    "totalPosts": 10,
     "totalConnections": 1,
     "maxNodesApplied": false,
-    "originalNodeCount": 7
+    "originalNodeCount": 10
   }
 }

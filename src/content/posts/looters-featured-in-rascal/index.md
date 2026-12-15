@@ -5,8 +5,8 @@ description: How Looters reframes treasure hunting and dungeon crawling as class
 tags:
   - Looters
   - Rascal
-image: ./Looters-Game-Mordite-Press.png
-imageAlt: Minotaur drama
+image: ./Rascal_Logo.png
+imageAlt: Rascal's logo
 imageOG: false
 hideCoverImage: false
 hideTOC: false
