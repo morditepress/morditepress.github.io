@@ -21,6 +21,6 @@ Then it was finished. In the end, one player in particular won that game, decisi
 
 Now we play a new game inside the old game. It uses the same board, the same pieces, but it's incomplete. Nobody reset the board. All the opportunities have been seized, all the glory won, all the villains embarrassed.
 
-The rules of that first game still loom; they're colossal foundations and we scramble through them like vermin. They don't have the same meaning that they once did. How could they? But they're still there, standing, meaning something.
+The rules of that first game still loom; they're the colossal foundations we scramble through them like vermin. They don't have the same meaning that they once did. How could they? But they're still there, standing, meaning something.
 
-Now we're stuck playing a game that's already been won, so there's not hope for us to win it. There's no end, no victory. The old rules are not for us, and if we're going to play this game we'll need to discover some rules of our own.
+Since we're stuck playing a game that's already been won, there's no hope for us to win. There's no end, no victory. The old rules are not for us, and if we're going to play this game we'll need to discover some rules of our own.
