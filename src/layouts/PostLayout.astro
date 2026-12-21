@@ -271,24 +271,10 @@ if (siteConfig.postOptions.graphView.enabled && siteConfig.postOptions.graphView
         {siteConfig.postOptions.postNavigation && (prevPost || nextPost) && (
           <nav class={`mt-8 pt-8 ${siteConfig.postOptions.linkedMentions.enabled ? '' : 'border-t border-primary-200 dark:border-primary-700'}`}>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {prevPost && (
-                <div class="text-left">
-                  <a
-                    href={`/posts/${prevPost.id}`}
-                    class="group block p-4 rounded-lg border border-primary-200 dark:border-primary-700 hover:border-highlight-300 dark:hover:border-highlight-600 transition-all duration-200 hover:shadow-md"
-                  >
-                    <h3 class="font-semibold text-primary-900 dark:text-primary-50 group-hover:text-highlight-600 dark:group-hover:text-highlight-400 transition-colors">
-                      {prevPost.data.title}
-                    </h3>
-                    <div class="flex justify-start mt-2">
-                      <Icon name="arrow-left" class="w-5 h-5 text-primary-500 dark:text-primary-400 group-hover:text-highlight-500 dark:group-hover:text-highlight-400 transition-colors" />
-                    </div>
-                  </a>
-                </div>
-              )}
+
 
               {nextPost && (
-                <div class={`text-right ${!prevPost ? 'md:col-start-2' : ''}`}>
+                <div class='text-right'>
                   <a
                     href={`/posts/${nextPost.id}`}
                     class="group block p-4 rounded-lg border border-primary-200 dark:border-primary-700 hover:border-highlight-300 dark:hover:border-highlight-600 transition-all duration-200 hover:shadow-md"
@@ -296,6 +282,22 @@ if (siteConfig.postOptions.graphView.enabled && siteConfig.postOptions.graphView
                     <h3 class="font-semibold text-primary-900 dark:text-primary-50 group-hover:text-highlight-600 dark:group-hover:text-highlight-400 transition-colors">
                       {nextPost.data.title}
                     </h3>
+                    <div class="flex justify-start mt-2">
+                      <Icon name="arrow-left" class="w-5 h-5 text-primary-500 dark:text-primary-400 group-hover:text-highlight-500 dark:group-hover:text-highlight-400 transition-colors" />
+                    </div>
+                  </a>
+                </div>
+              )}
+               {prevPost && (
+                <div class={`text-left ${!nextPost ? 'md:col-start-2' : ''}`}>
+                  <a
+                    href={`/posts/${prevPost.id}`}
+                    class="group block p-4 rounded-lg border border-primary-200 dark:border-primary-700 hover:border-highlight-300 dark:hover:border-highlight-600 transition-all duration-200 hover:shadow-md"
+                  >
+                    <h3 class="font-semibold text-primary-900 dark:text-primary-50 group-hover:text-highlight-600 dark:group-hover:text-highlight-400 transition-colors">
+                      {prevPost.data.title}
+                    </h3>
+
                     <div class="flex justify-end mt-2">
                       <Icon name="arrow-right" class="w-5 h-5 text-primary-500 dark:text-primary-400 group-hover:text-highlight-500 dark:group-hover:text-highlight-400 transition-colors" />
                     </div>
