@@ -1,6 +1,6 @@
 ---
 title: Illustrated Rap Sheet by Duamn
-date: 2026-12-20
+date: 2026-12-21
 description: "Feast thine eyes upon this new rap sheet for Looters: A Game of Unlicensed Adventure!"
 tags:
   - Looters
@@ -8,7 +8,7 @@ tags:
   - Torchbearer
   - Rap Sheet
 image: ./looters_rap_sheet_preview.png
-imageAlt: "Looters rap sheet"
+imageAlt: Looters rap sheet
 imageOG: true
 hideCoverImage: false
 hideTOC: false
