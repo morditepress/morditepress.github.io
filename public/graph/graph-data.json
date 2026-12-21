@@ -22,6 +22,13 @@
       "connections": 0
     },
     {
+      "id": "illustrated-rap-sheet-by-duamn",
+      "type": "post",
+      "title": "Illustrated Rap Sheet by Duamn",
+      "slug": "illustrated-rap-sheet-by-duamn",
+      "connections": 0
+    },
+    {
       "id": "it-cant-be",
       "type": "post",
       "title": "It Can't Be!",
@@ -57,6 +64,13 @@
       "connections": 1
     },
     {
+      "id": "looters-smash-grab-updated-12",
+      "type": "post",
+      "title": "Looters Smash & Grab Updated! (1.2)",
+      "slug": "looters-smash-grab-updated-12",
+      "connections": 0
+    },
+    {
       "id": "owen-on-born-to-lose",
       "type": "post",
       "title": "Owen on Born to Lose",
@@ -79,9 +93,9 @@
     }
   ],
   "metadata": {
-    "totalPosts": 10,
+    "totalPosts": 12,
     "totalConnections": 1,
     "maxNodesApplied": false,
-    "originalNodeCount": 10
+    "originalNodeCount": 12
   }
 }

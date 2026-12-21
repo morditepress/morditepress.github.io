@@ -46,18 +46,7 @@ views:
       and:
         - file.folder.startsWith("posts")
     order:
-      - file.name
-      - title
       - description
-      - date
-      - image
-      - imageAlt
-      - featured
-      - hideTOC
-      - tags
-      - environment
-      - noIndex
-      - aliases
     sort:
       - property: date
         direction: DESC
