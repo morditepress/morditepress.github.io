@@ -16,7 +16,7 @@ environment: Production
 noIndex: false
 ---
 Feast thine eyes upon the new rap sheet for ***Looters: A Game of Unlicensed Adventure!*** 
-
+![](looters_rap_sheet_preview.png)
 Illustrated by [Duamn Figueroa Rassol](https://bsky.app/profile/duamn.bsky.social) and designed by Owen, this new rap sheet has influences from [Ben Morgan](https://ad1066.com/bens-character-sheets)'s excellent *Torchbearer 1e* character sheet. We also found inspiration in the mind-blowing [*Warhammer Fantasy Roleplay* sheet](https://www.belloflostsouls.net/wp-content/uploads/2016/09/WFRP-character-sheet.jpg). It should go without saying, but we didn't use "ai" to make this. 
 
 This sheet's free as part of your downloads for ***Looters Book I: Smash & Grab***, available on [RPGtrader](https://rpgtrader.com/products/6902/looters-smash-grab), [itch.io](https://mordite-press.itch.io/looters-smash-grab), and [DriveThruRPG](https://www.drivethrurpg.com/en/product/573045/looters-smash-grab). I guess you could also right-click.
