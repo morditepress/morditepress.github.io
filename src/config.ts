@@ -355,9 +355,9 @@ export const siteConfig: SiteConfig = {
         // icon: "book-open",
       },
       {
-        title: "Matt's Instagram",
-        url: "https://www.instagram.com/number_none/",
-        icon: "instagram",
+        title: "Mordite Press on Bluesky",
+        url: "https://bsky.app/profile/morditepress.bsky.social",
+        icon: "bluesky",
       },
     ],
   },
