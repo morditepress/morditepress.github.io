@@ -355,7 +355,7 @@ export const siteConfig: SiteConfig = {
         // icon: "book-open",
       },
       {
-        title: "Mordite Press on Bluesky",
+        title: "Bluesky",
         url: "https://bsky.app/profile/morditepress.bsky.social",
         icon: "bluesky",
       },
