@@ -327,9 +327,9 @@ export const siteConfig: SiteConfig = {
         { title: 'The Grind', url: '/projects/the-grind'},
         { title: 'View All', url: '/projects' },
       ] },
-      { title: "Docs", url: "/docs" },
+      // { title: "Docs", url: "/docs" },
+      { title: "About", url: "/about/"},
       { title: "Archives", url: "https://archive.mordite.press"},
-      // { title: "About", url: "/about/"},
         // children: [
         //   { title: "Privacy Policy", url: "/privacy-policy/" }
         // ] },
