@@ -6,9 +6,7 @@ hideTOC: false
 environment: Production
 aliases:
 ---
-![](attachments/mordite%20press%20logo.png)
-
-<center><strong>Mordite Press</strong> makes stuff for tabletop RPGs.</center>
+![](attachments/mordite%20press%20logo.png)<center><strong>Mordite Press</strong> makes stuff for tabletop RPGs.</center>
 
 We've made open-license books for Torchbearer, collaborations with [MRDR HOBO](https://mrdrhobo.itch.io/), and original games and adventures of our own. 
 
