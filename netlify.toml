@@ -146,12 +146,6 @@
 # Generated redirects from content aliases
 
 [[redirects]]
-  from = "/about-us"
-  to = "/about"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/contact-me"
   to = "/contact"
   status = 301
