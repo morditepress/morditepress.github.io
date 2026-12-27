@@ -39,6 +39,7 @@ export interface Props {
 }
 
 const { seoData, bodyClass = '' } = Astro.props;
+const ogUrl = new URL(Astro.url.pathname, siteConfig.site).href;
 
 // Determine scrollbar class based on configuration
 const scrollbarClass = siteConfig.hideScrollBar ? '' : 'show-scrollbars';
@@ -63,7 +64,7 @@ const scrollbarClass = siteConfig.hideScrollBar ? '' : 'show-scrollbars';
   <!-- Open Graph -->
   <meta property="og:title" content={seoData.title}>
   <meta property="og:description" content={seoData.description}>
-  <meta property="og:url" content={seoData.canonical}>
+  <meta property="og:url" content={ogUrl}>
   <meta property="og:type" content={seoData.ogType}>
   <meta property="og:site_name" content={siteConfig.title}>
 
