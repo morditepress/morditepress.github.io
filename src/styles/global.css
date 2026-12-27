@@ -728,7 +728,7 @@ textarea {
 
 /* Ensure images in grids are properly sized */
 .prose .image-grid img {
-  aspect-ratio: 16/9; /* Maintain consistent aspect ratio */
+  aspect-ratio: 297/210; /* Maintain consistent A4 aspect ratio */
   object-fit: cover;
 }
 

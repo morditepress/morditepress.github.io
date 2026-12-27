@@ -36,8 +36,8 @@ import { siteConfig } from '../config';
     imageParagraphs.forEach((paraInfo) => {
       const { paragraph, imageCount } = paraInfo;
 
-      // Process paragraphs with 2 or more images
-      if (imageCount >= 2) {
+      // Process paragraphs with 1 or more images
+      if (imageCount >= 1) {
 
         // Create gallery container
         const galleryContainer = document.createElement('div');
