@@ -68,6 +68,7 @@ var DEFAULT_SETTINGS = {
   addPropertyButton: false,
   deemphasizeProperties: false,
   instructions: false,
+  showPluginIcons: false,
   // Mobile-specific
   mobileChevronsIcon: false,
   navigateBackButton: false,
@@ -228,6 +229,7 @@ var _UIManager = class _UIManager {
     this.applyVisibilityState(body, "hide-new-tab-icon", this.settings.newTabIcon);
     this.applyVisibilityState(body, "hide-tab-close-button", this.settings.tabCloseButton);
     body.classList.toggle("hider-status", this.settings.statusBar);
+    body.classList.toggle("ui-tweaker-show-plugin-icons", this.settings.showPluginIcons);
     this.applyVisibilityState(body, "hider-scroll", this.settings.scrollBars);
     if (this.settings.scrollBars === "reveal") {
       this.setupScrollbarRevealListeners();
@@ -548,7 +550,8 @@ _UIManager.ICON_BUTTON_HIDES = [
   { settingKey: "collapseAllButton", containerSelector: ".clickable-icon.nav-action-button", icons: ["lucide-chevrons-up-down", "lucide-chevrons-down-up"] },
   { settingKey: "readingModeButton", containerSelector: ".view-header .clickable-icon.view-action", icons: ["lucide-book-open", "lucide-edit-3"] },
   { settingKey: "bookmarkedButton", containerSelector: ".view-header .clickable-icon.view-action", icons: ["lucide-bookmark"] },
-  { settingKey: "searchSettingsButton", containerSelector: ".search-row .clickable-icon", icons: ["lucide-sliders-horizontal"] },
+  { settingKey: "searchSettingsButton", containerSelector: ".search-row .clickable-icon", icons: ["lucide-sliders-horizontal", "lucide-ellipsis"] },
+  // Obsidian 1.16 uses the ellipsis
   { settingKey: "mobileChevronsIcon", containerSelector: ".mobile-navbar .navbar-action-flair", icons: ["lucide-chevrons-up-down"] }
 ];
 var UIManager = _UIManager;
@@ -729,6 +732,11 @@ function registerCommands(context) {
   });
   registerToggleCommand(plugin, "toggle-instructions", "Toggle instructions", async () => {
     settings.instructions = !settings.instructions;
+    await saveSettings();
+    refresh();
+  });
+  registerToggleCommand(plugin, "toggle-plugin-icons", "Toggle plugin icons in settings", async () => {
+    settings.showPluginIcons = !settings.showPluginIcons;
     await saveSettings();
     refresh();
   });
@@ -1152,6 +1160,7 @@ var HiderTab = class extends TabRenderer {
       "rightSidebarToggleButton",
       "tooltips",
       "instructions",
+      "showPluginIcons",
       "searchSuggestions",
       "searchTermCounts",
       "propertiesInReadingView",
@@ -1274,6 +1283,7 @@ var HiderTab = class extends TabRenderer {
     );
     this.addToggleSetting(statusUIGroup, "Hide tooltips", "Hides all tooltips.", "tooltips");
     this.addToggleSetting(statusUIGroup, "Hide instructions", "Hides instructional tips in modals.", "instructions");
+    this.addToggleSetting(statusUIGroup, "Show plugin icons in settings", "Show icons next to community plugins in the settings sidebar. Only plugins that include an icon have one to show.", "showPluginIcons");
     const searchGroup = new import_obsidian5.SettingGroup(container).setHeading("Search");
     this.addToggleSetting(searchGroup, "Hide search suggestions", "Hides suggestions in search pane.", "searchSuggestions");
     this.addToggleSetting(searchGroup, "Hide count of search term matches", "Hides the number of matches within each search result.", "searchTermCounts");
@@ -4269,6 +4279,11 @@ var _UITweakerSettingTab = class _UITweakerSettingTab extends import_obsidian12.
                 name: "Hide instructions",
                 desc: "Hides instructional tips in modals.",
                 control: { type: "toggle", key: "instructions" }
+              },
+              {
+                name: "Show plugin icons in settings",
+                desc: "Show icons next to community plugins in the settings sidebar. Only plugins that include an icon have one to show.",
+                control: { type: "toggle", key: "showPluginIcons" }
               }
             ]
           },
@@ -5027,6 +5042,7 @@ _UITweakerSettingTab.HIDER_RESET_KEYS = [
   "rightSidebarToggleButton",
   "tooltips",
   "instructions",
+  "showPluginIcons",
   "searchSuggestions",
   "searchTermCounts",
   "propertiesInReadingView",
@@ -6062,6 +6078,8 @@ var ExplorerManager = class {
       "New note": "newNote",
       "New folder": "newFolder",
       "Change sort order": "sortOrder",
+      "Sort": "sortOrder",
+      // Obsidian 1.16 renamed the button
       "Auto-reveal current file": "autoReveal",
       "Collapse all": "collapseAll",
       "Expand all": "collapseAll"
@@ -6108,6 +6126,7 @@ var ExplorerManager = class {
         return true;
       }
     );
+    this.mergeRenamedSortButton();
     const savedItems = this.plugin.settings.explorerButtonItems || [];
     const savedItemsMap = new Map(savedItems.map((item) => [item.id, item]));
     const matchedSavedIds = /* @__PURE__ */ new Set();
@@ -6174,6 +6193,23 @@ var ExplorerManager = class {
       this.plugin.settings.explorerButtonItems.push(...newItems);
       void this.plugin.saveSettings();
     }
+  }
+  /**
+   * UI Tweaker 0.4.10 and earlier did not recognize the sort button on Obsidian 1.16, where its label changed to "Sort", and saved it as a second, external button. Fold that entry back into the native one, keeping it hidden if either was.
+   */
+  mergeRenamedSortButton() {
+    const items = this.plugin.settings.explorerButtonItems || [];
+    const duplicate = items.find((item) => item.id === "external-sort" && item.type === "external");
+    if (!duplicate) return;
+    const native = items.find((item) => item.id === "native-sortOrder");
+    if (native) {
+      native.hidden = Boolean(native.hidden || duplicate.hidden);
+      items.splice(items.indexOf(duplicate), 1);
+    } else {
+      duplicate.id = "native-sortOrder";
+      duplicate.type = "native";
+    }
+    void this.plugin.saveSettings();
   }
   /**
    * Set up mutation observer to detect new external buttons
@@ -6389,6 +6425,8 @@ var ExplorerManager = class {
       "New note": { icon: "lucide-edit", key: "newNote" },
       "New folder": { icon: "lucide-folder-plus", key: "newFolder" },
       "Change sort order": { icon: "lucide-sort-asc", key: "sortOrder" },
+      "Sort": { icon: "lucide-sort-asc", key: "sortOrder" },
+      // Obsidian 1.16 renamed the button
       "Auto-reveal current file": { icon: "lucide-gallery-vertical", key: "autoReveal" },
       "Collapse all": { icon: "lucide-chevrons-up-down", key: "collapseAll" }
     };
